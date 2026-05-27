@@ -1,0 +1,60 @@
+=== Modul 7 - Prosedur dan Fungsi ===
+
+Modul 7 - Array (Bahasa Go)
+
+Modul ini menjelaskan penggunaan struktur data Array dalam bahasa pemrograman Go. Materi mencakup deklarasi array, akses elemen, penggunaan fungsi len, serta slice (array dinamis) yang umum digunakan dalam pengembangan perangkat lunak.
+
+---
+
+📌 Pengertian Array
+
+Array adalah struktur data statis yang menyimpan kumpulan elemen dengan tipe data yang sama dalam jumlah tetap. Ukuran array harus diketahui saat deklarasi dan tidak bisa berubah setelahnya. Isi didalam array umumnya dinamakan index, dan index ini dimulai dari 0.
+
+!Array
+
+---
+
+🛠️ Notasi Deklarasi Array dalam Go
+
+---
+
+📏 Ukuran dan Indeks
+Ukuran array dapat diperoleh dengan fungsi len().
+Indeks array dimulai dari 0 sampai len(array)-1.
+
+---
+
+📌 Slice (Array Dinamis)
+Slice adalah array dinamis yang ukurannya bisa berubah saat program berjalan. Slice sangat fleksibel dan banyak digunakan dalam pemrograman Go modern.
+
+Deklarasi:
+
+Prealokasi slice:
+
+---
+
+📈 Fungsi Built-in Slice
+!Tabel Fungsi Built-in Slice
+
+Contoh Penggunaan:
+
+---
+
+📚 Latihan Soal (Rekomendasi)
+Buat array berisi bilangan bulat sejumlah N, tampilkan:
+Seluruh isi array
+Elemen dengan indeks ganjil
+Elemen dengan indeks genap
+Elemen dengan indeks kelipatan X
+Rata-rata dan simpangan baku dari isi array
+Frekuensi kemunculan suatu angka
+Hapus elemen array pada indeks tertentu
+
+ Contoh Input
+ 
+ Contoh Output
+Buat program yang menyimpan nama-nama klub sepak bola pemenang berdasarkan input hasil pertandingan.
+
+Contoh Input
+
+Contoh Output

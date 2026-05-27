@@ -1,0 +1,60 @@
+=== Asesmen Final Praktikum Alpro ===
+
+🧪 Praktikum Golang – Struktur Data Dasar & Studi Kasus Sederhana
+
+Selamat datang di assesmen praktikum Golang! Pada tugas ini, Anda akan menyelesaikan 5 soal berbasis studi kasus sederhana yang melibatkan konsep dasar pemrograman seperti function, procedure, array, sorting, dan searching.
+
+---
+
+📌 Petunjuk Umum
+Lengkapi skeleton code yang tersedia di setiap soal.
+Jalankan program untuk setiap soal.
+Ambil screenshot output dari program yang berhasil dijalankan.
+Tulis penjelasan singkat (1–2 kalimat) tentang bagaimana solusi Anda bekerja.
+Kumpulkan hasil pengerjaan Anda dalam satu file PDF atau folder ZIP berisi file .go, screenshot, dan penjelasan.
+
+---
+
+📚 Daftar Soal
+
+✅ Soal 1: Menghitung Total Harga Belanja (Function + Array)
+Studi Kasus: 
+Seorang kasir ingin menghitung total harga dari item yang dibeli pelanggan. Harga produk disimpan dalam array.
+
+Skeleton Code:
+
+✅ Soal 2: Pencarian Nama Mahasiswa (Sequential Search + Procedure)
+Studi Kasus:
+Dosen ingin memeriksa apakah seorang mahasiswa hadir di dalam daftar absensi hari ini.
+
+Skeleton Code:
+
+✅ Soal 3: Login Sistem Perpustakaan (Binary Search + Array Terurut)
+Studi Kasus:
+Sistem login perpustakaan ingin mencari apakah ID tertentu sudah terdaftar di sistem.
+
+Skeleton Code:
+
+✅ Soal 4: Mengurutkan Nilai Mahasiswa (Selection Sort)
+Studi Kasus:
+Dosen ingin mengurutkan nilai akhir mahasiswa untuk menentukan ranking.
+
+Skeleton Code:
+
+✅ Soal 5: Menyusun Urutan Antrian Tiket (Insertion Sort + Function)
+Studi Kasus:
+Panitia konser ingin mengurutkan daftar antrian nomor tiket pembeli.
+
+Skeleton Code:
+
+📝 Format Pengumpulan
+Format file: .zip atau .pdf
+Isi:
+Semua file kode (.go)
+Screenshot output masing-masing program
+Penjelasan singkat untuk setiap soal
+
+Contoh Struktur Folder
+
+Link Pengumpulan
+Pengumpulan Asesmen Final Alpro

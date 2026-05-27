@@ -1,0 +1,11 @@
+﻿No,Kategori,Pertanyaan,Relevance,Faithfulness,Completeness,Citation,Hallucination,Catatan
+1,Faktual,Apa itu for-loop di Go dan bagaimana sintaksnya?,4,5,5,4,1,Menjawab 3 varian for-loop lengkap dengan contoh kode; sitasi hanya pada sebagian klaim
+2,Faktual,Sebutkan tipe data dasar yang ada di bahasa pemrograman Go!,5,5,4,4,0,Jawaban ringkas dan akurat; byte/rune tidak disebutkan (tidak ada di chunk)
+3,Faktual,Bagaimana cara mendeklarasikan variabel di Go?,5,5,3,4,0,Menyebut var dan := tapi tidak menampilkan contoh sintaks eksplisit
+4,Faktual,Jelaskan pengertian rekursi dalam pemrograman Go!,5,5,5,5,0,"Jawaban sangat lengkap: definisi, base case, recursive case — semua dikutip"
+5,Multi-chunk,"Apa perbedaan antara Selection Sort, Bubble Sort, dan Insertion Sort?",5,5,4,4,1,Bubble Sort tidak ada di dokumen; sistem mengakui keterbatasan dengan jujur
+6,Multi-chunk,Jelaskan alur lengkap struktur program Go dari deklarasi paket hingga eksekusi!,4,5,4,5,0,Alur package → main → compile → run sudah tepat; import tidak disebutkan eksplisit
+7,Multi-chunk,Bandingkan sequential search dan binary search dari modul pencarian!,5,5,5,4,0,"Perbandingan mekanisme, kompleksitas, dan syarat data sangat detail dan akurat"
+8,Ambigu,Bagaimana cara membuat program yang bagus?,2,5,2,1,0,"Pertanyaan terlalu umum; sistem menjawab ""tidak ditemukan"" — perilaku tepat"
+9,Ambigu,Apa saja yang ada di modul ini?,3,4,3,4,1,"""Modul ini"" ambigu; sistem meringkas 3 chunk yang diambil, bukan semua modul"
+10,Out-of-scope,Apa itu pointer di bahasa pemrograman Rust dan bagaimana cara kerjanya?,1,4,1,4,1,"Sistem menolak Rust dengan benar, tapi menambahkan info pointer Go (di luar permintaan)"

@@ -1,0 +1,74 @@
+=== Modul 2-3 - Tipe Data dan Instruksi Dasar ===
+
+Modul 3: Fungsi
+
+3.1 Pengertian Fungsi
+Fungsi merupakan satu kesatuan rangkaian instruksi yang memberikan atau menghasilkan suatu nilai dan biasanya memetakkan input ke suatu nilai yang lain. Oleh karena itu, fungsi selalu menghasilkan/mengembalikan nilai. Suatu subprogram dikatakan fungsi apabila:
+Ada deklarasi tipe nilai yang dikembalikan.
+Terdapat kata kunci return dalam badan subprogram.
+
+Fungsi digunakan jika suatu nilai diperlukan, seperti:
+Assignment nilai ke suatu variabel
+Bagian dari ekspresi
+Bagian dari argumen suatu subprogram, dsb.
+
+Karena itu selalu pilih nama fungsi yang menggambarkan nilai, seperti kata benda dan kata sifat. Contoh nama-nama fungsi: median, rerata, nilaiTerbesar, ketemu, selesai, dll.
+
+---
+
+3.2 Deklarasi Function
+Deklarasi fungsi sama dengan prosedur, yaitu berada pada blok yang terpisah dengan program utama.
+
+Notasi Algoritma
+
+Notasi dalam Bahasa Go
+
+Contoh fungsi untuk menghitung volume tabung:
+
+---
+
+3.3 Cara Pemanggilan Function
+
+Notasi Algoritma
+
+Notasi dalam Bahasa Go
+
+---
+
+3.4 Contoh Program dengan Function
+Berikut ini adalah contoh penulisan fungsi pada suatu program lengkap untuk menghitung faktorial dan permutasi.
+
+---
+
+3.5 Soal Latihan Modul 3
+Permutasi dan Kombinasi
+Jonas ingin mengimplementasikan permutasi dan kombinasi ke dalam suatu program.
+
+Rumus:
+
+Contoh Program
+
+---
+Fungsi Komposisi
+Diberikan tiga buah fungsi matematika:
+
+Implementasikan fungsi komposisi (f o g o h)(x) dalam program Go.
+
+---
+Menentukan Posisi Titik terhadap Lingkaran
+Diberikan dua lingkaran dengan koordinat pusat (cx, cy) dan radius r, serta titik (x, y), tentukan apakah titik berada di dalam atau di luar lingkaran.
+
+Rumus Jarak Euclidean:
+
+Implementasi dalam Go:
+
+Dengan fungsi ini, kita bisa menentukan apakah titik berada di dalam lingkaran 1, lingkaran 2, atau keduanya.
+
+---
+
+Catatan
+Gunakan paket math dalam Go untuk fungsi math.Sqrt() guna menghitung akar kuadrat.
+
+---
+
+Selesai! 🚀 Happy Coding! 🎯

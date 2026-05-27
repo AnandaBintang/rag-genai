@@ -1,0 +1,14 @@
+﻿Kategori,Parameter,Nilai
+Dokumen,jumlah_dokumen,11
+Dokumen,domain,Algoritma & Pemrograman Go
+Dokumen,sumber,github.com/AnandaBintang/modul-praktikum-alpro-if-telkom-university
+Chunking,chunk_size,500
+Chunking,chunk_overlap,100
+Chunking,jumlah_chunk,18
+Embedding,model,paraphrase-multilingual-MiniLM-L12-v2
+Embedding,dimensi,384
+VectorStore,tipe,FAISS IndexFlatIP
+VectorStore,metric,cosine similarity (normalized IP)
+Retrieval,top_k,3
+LLM,model,llama-3.3-70b-versatile
+LLM,provider,Groq API

@@ -1,0 +1,16 @@
+﻿experiment,config_label,chunk_size,chunk_overlap,top_k,n_retrieved,question,top1_score,avg_score,top1_chunk_id
+top_k,top_k=1,500,100,1,1,Apa itu for-loop di Go dan bagaimana sintaksnya?,0.4046,0.4046,jsonl_0_chunk0000
+top_k,top_k=1,500,100,1,1,Jelaskan algoritma selection sort,0.8849,0.8849,jsonl_6_chunk0000
+top_k,top_k=1,500,100,1,1,Bagaimana cara mendeklarasikan variabel di Go?,0.5153,0.5153,jsonl_0_chunk0001
+top_k,top_k=1,500,100,1,1,Apa itu rekursi dalam pemrograman?,0.7704,0.7704,jsonl_2_chunk0000
+top_k,top_k=1,500,100,1,1,Bagaimana cara menggunakan array di Go?,0.553,0.553,jsonl_4_chunk0000
+top_k,top_k=3,500,100,3,3,Apa itu for-loop di Go dan bagaimana sintaksnya?,0.4046,0.3614,jsonl_0_chunk0000
+top_k,top_k=3,500,100,3,3,Jelaskan algoritma selection sort,0.8849,0.7827,jsonl_6_chunk0000
+top_k,top_k=3,500,100,3,3,Bagaimana cara mendeklarasikan variabel di Go?,0.5153,0.4355,jsonl_0_chunk0001
+top_k,top_k=3,500,100,3,3,Apa itu rekursi dalam pemrograman?,0.7704,0.6086,jsonl_2_chunk0000
+top_k,top_k=3,500,100,3,3,Bagaimana cara menggunakan array di Go?,0.553,0.4507,jsonl_4_chunk0000
+top_k,top_k=5,500,100,5,5,Apa itu for-loop di Go dan bagaimana sintaksnya?,0.4046,0.3447,jsonl_0_chunk0000
+top_k,top_k=5,500,100,5,5,Jelaskan algoritma selection sort,0.8849,0.7,jsonl_6_chunk0000
+top_k,top_k=5,500,100,5,5,Bagaimana cara mendeklarasikan variabel di Go?,0.5153,0.3903,jsonl_0_chunk0001
+top_k,top_k=5,500,100,5,5,Apa itu rekursi dalam pemrograman?,0.7704,0.5533,jsonl_2_chunk0000
+top_k,top_k=5,500,100,5,5,Bagaimana cara menggunakan array di Go?,0.553,0.3937,jsonl_4_chunk0000

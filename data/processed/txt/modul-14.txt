@@ -1,0 +1,104 @@
+=== Modul 14 - Pengurutan (Sorting) ===
+
+🚀 Latihan Golang: Sistem Pencarian & Pengurutan Nilai Mahasiswa
+
+Latihan ini dirancang untuk memahami dasar-dasar pemrograman menggunakan bahasa Go dengan studi kasus sederhana yaitu pencarian dan pengurutan nilai mahasiswa. Cocok untuk pemula yang ingin menguasai:
+✅ Function & Procedure
+✅ Array
+✅ Sequential Search
+✅ Binary Search
+✅ Selection Sort
+✅ Insertion Sort
+
+---
+
+📘 Studi Kasus
+
+Kita ingin membuat sistem untuk:
+Menyimpan data nilai mahasiswa dalam sebuah array
+Menyortir array tersebut menggunakan metode:
+Selection Sort
+Insertion Sort
+Mencari nilai tertentu menggunakan metode:
+Sequential Search
+Binary Search
+
+---
+
+📥 Contoh Input
+
+📥 Contoh Output
+
+---
+
+🧱 Hint (Skeleton Code)
+
+```go
+package main
+
+import "fmt"
+
+// TODO: Function untuk mencetak array
+func printArray(arr []int) {
+ // Implementasi di sini
+}
+
+// TODO: Procedure untuk Selection Sort
+func selectionSort(arr []int) {
+ // Implementasi di sini
+}
+
+// TODO: Procedure untuk Insertion Sort
+func insertionSort(arr []int) {
+ // Implementasi di sini
+}
+
+// TODO: Function untuk Sequential Search
+func sequentialSearch(arr []int, target int) int {
+ // Implementasi di sini
+ return -1
+}
+
+// TODO: Function untuk Binary Search
+func binarySearch(arr []int, target int) int {
+ // Implementasi di sini
+ return -1
+}
+
+func main() {
+ // Contoh array nilai mahasiswa
+ nilai := []int{75, 60, 90, 80, 70, 85}
+ target := 80
+
+ fmt.Println("Nilai mahasiswa (sebelum sorting):")
+ printArray(nilai)
+
+ // Salin array untuk sort
+ selectionSorted := make([]int, len(nilai))
+ copy(selectionSorted, nilai)
+ selectionSort(selectionSorted)
+ fmt.Println("Setelah Selection Sort:")
+ printArray(selectionSorted)
+
+ insertionSorted := make([]int, len(nilai))
+ copy(insertionSorted, nilai)
+ insertionSort(insertionSorted)
+ fmt.Println("Setelah Insertion Sort:")
+ printArray(insertionSorted)
+
+ // Sequential Search
+ fmt.Println("\nSequential Search:")
+ indexSeq := sequentialSearch(nilai, target)
+ if indexSeq != -1 {
+ fmt.Printf("Nilai %d ditemukan pada indeks %d\n", target, indexSeq)
+ } else {
+ fmt.Printf("Nilai %d tidak ditemukan\n", target)
+ }
+
+ // Binary Search
+ fmt.Println("\nBinary Search:")
+ // Gunakan built-in sort sebelum binary search
+ // sort.Ints(nilai)
+ // indexBin := binarySearch(nilai, target)
+ // ...
+}

@@ -1,0 +1,46 @@
+﻿experiment,config_label,chunk_size,chunk_overlap,top_k,n_chunks_total,question,rank,chunk_id,source,score,content_preview
+chunk_size,small,300,50,3,26,Apa itu for-loop di Go dan bagaimana sintaksnya?,1,jsonl_0_chunk0001,modul-1/README.md,0.4375,ekstensi .go. Setiap program Go disimpan dalam satu folder terpisah. Nama folder
+chunk_size,small,300,50,3,26,Apa itu for-loop di Go dan bagaimana sintaksnya?,2,jsonl_0_chunk0000,modul-1/README.md,0.4046,Modul 1: Algoritma dan Pemrograman 2 Pendahuluan Modul ini adalah bagian dari pr
+chunk_size,small,300,50,3,26,Apa itu for-loop di Go dan bagaimana sintaksnya?,3,jsonl_0_chunk0002,modul-1/README.md,0.4031,Go: Operasi Numerik : +: Penjumlahan (bisa juga untuk konkatenasi string) -: Pen
+chunk_size,small,300,50,3,26,Jelaskan algoritma selection sort,1,jsonl_6_chunk0000,modul-12/README.md,0.8849,Selection Sort Pengertian Selection Sort Algoritma Selection Sort merupakan sala
+chunk_size,small,300,50,3,26,Jelaskan algoritma selection sort,2,jsonl_7_chunk0000,modul-13/README.md,0.8059,Pengertian Insertion Sort Insertion sort merupakan salah satu jenis dari algorit
+chunk_size,small,300,50,3,26,Jelaskan algoritma selection sort,3,jsonl_9_chunk0000,modul-14/README.md,0.6573,🚀 Latihan Golang: Sistem Pencarian & Pengurutan Nilai Mahasiswa Latihan ini dira
+chunk_size,small,300,50,3,26,Bagaimana cara mendeklarasikan variabel di Go?,1,jsonl_0_chunk0002,modul-1/README.md,0.4216,Go: Operasi Numerik : +: Penjumlahan (bisa juga untuk konkatenasi string) -: Pen
+chunk_size,small,300,50,3,26,Bagaimana cara mendeklarasikan variabel di Go?,2,jsonl_0_chunk0000,modul-1/README.md,0.4069,Modul 1: Algoritma dan Pemrograman 2 Pendahuluan Modul ini adalah bagian dari pr
+chunk_size,small,300,50,3,26,Bagaimana cara mendeklarasikan variabel di Go?,3,jsonl_0_chunk0001,modul-1/README.md,0.3896,ekstensi .go. Setiap program Go disimpan dalam satu folder terpisah. Nama folder
+chunk_size,small,300,50,3,26,Apa itu rekursi dalam pemrograman?,1,jsonl_2_chunk0000,modul-4/README.md,0.7704,Modul 4 Rekursif Pendahuluan Rekursi adalah sebuah konsep dalam pemrograman di m
+chunk_size,small,300,50,3,26,Apa itu rekursi dalam pemrograman?,2,jsonl_0_chunk0000,modul-1/README.md,0.5609,Modul 1: Algoritma dan Pemrograman 2 Pendahuluan Modul ini adalah bagian dari pr
+chunk_size,small,300,50,3,26,Apa itu rekursi dalam pemrograman?,3,jsonl_3_chunk0000,modul-5/README.md,0.4944,"Modul 5: Latihan - Function, Procedure, Recursive Modul ini hanya berisi soal la"
+chunk_size,small,300,50,3,26,Bagaimana cara menggunakan array di Go?,1,jsonl_4_chunk0000,modul-7/README.md,0.553,Modul 7 - Array (Bahasa Go) Modul ini menjelaskan penggunaan struktur data Array
+chunk_size,small,300,50,3,26,Bagaimana cara menggunakan array di Go?,2,jsonl_0_chunk0002,modul-1/README.md,0.4233,Go: Operasi Numerik : +: Penjumlahan (bisa juga untuk konkatenasi string) -: Pen
+chunk_size,small,300,50,3,26,Bagaimana cara menggunakan array di Go?,3,jsonl_0_chunk0000,modul-1/README.md,0.373,Modul 1: Algoritma dan Pemrograman 2 Pendahuluan Modul ini adalah bagian dari pr
+chunk_size,medium,500,100,3,18,Apa itu for-loop di Go dan bagaimana sintaksnya?,1,jsonl_0_chunk0000,modul-1/README.md,0.4046,Modul 1: Algoritma dan Pemrograman 2 Pendahuluan Modul ini adalah bagian dari pr
+chunk_size,medium,500,100,3,18,Apa itu for-loop di Go dan bagaimana sintaksnya?,2,jsonl_0_chunk0001,modul-1/README.md,0.3449,"dalam memori. Dalam Go, deklarasi variabel dilakukan dengan kata kunci var, atau"
+chunk_size,medium,500,100,3,18,Apa itu for-loop di Go dan bagaimana sintaksnya?,3,jsonl_0_chunk0002,modul-1/README.md,0.3347,value antara 32-127. Baris kedua berisi 3 karakter tanpa spasi. Output : Terdiri
+chunk_size,medium,500,100,3,18,Jelaskan algoritma selection sort,1,jsonl_6_chunk0000,modul-12/README.md,0.8849,Selection Sort Pengertian Selection Sort Algoritma Selection Sort merupakan sala
+chunk_size,medium,500,100,3,18,Jelaskan algoritma selection sort,2,jsonl_7_chunk0000,modul-13/README.md,0.8059,Pengertian Insertion Sort Insertion sort merupakan salah satu jenis dari algorit
+chunk_size,medium,500,100,3,18,Jelaskan algoritma selection sort,3,jsonl_9_chunk0000,modul-14/README.md,0.6573,🚀 Latihan Golang: Sistem Pencarian & Pengurutan Nilai Mahasiswa Latihan ini dira
+chunk_size,medium,500,100,3,18,Bagaimana cara mendeklarasikan variabel di Go?,1,jsonl_0_chunk0001,modul-1/README.md,0.5153,"dalam memori. Dalam Go, deklarasi variabel dilakukan dengan kata kunci var, atau"
+chunk_size,medium,500,100,3,18,Bagaimana cara mendeklarasikan variabel di Go?,2,jsonl_0_chunk0000,modul-1/README.md,0.4069,Modul 1: Algoritma dan Pemrograman 2 Pendahuluan Modul ini adalah bagian dari pr
+chunk_size,medium,500,100,3,18,Bagaimana cara mendeklarasikan variabel di Go?,3,jsonl_6_chunk0003,modul-12/README.md,0.3842,"3, 1, 4, 0, 7): | Iterasi | Langkah Perbandingan | Status Swap | Hasil Sementara"
+chunk_size,medium,500,100,3,18,Apa itu rekursi dalam pemrograman?,1,jsonl_2_chunk0000,modul-4/README.md,0.7704,Modul 4 Rekursif Pendahuluan Rekursi adalah sebuah konsep dalam pemrograman di m
+chunk_size,medium,500,100,3,18,Apa itu rekursi dalam pemrograman?,2,jsonl_0_chunk0000,modul-1/README.md,0.5609,Modul 1: Algoritma dan Pemrograman 2 Pendahuluan Modul ini adalah bagian dari pr
+chunk_size,medium,500,100,3,18,Apa itu rekursi dalam pemrograman?,3,jsonl_3_chunk0000,modul-5/README.md,0.4944,"Modul 5: Latihan - Function, Procedure, Recursive Modul ini hanya berisi soal la"
+chunk_size,medium,500,100,3,18,Bagaimana cara menggunakan array di Go?,1,jsonl_4_chunk0000,modul-7/README.md,0.553,Modul 7 - Array (Bahasa Go) Modul ini menjelaskan penggunaan struktur data Array
+chunk_size,medium,500,100,3,18,Bagaimana cara menggunakan array di Go?,2,jsonl_0_chunk0001,modul-1/README.md,0.426,"dalam memori. Dalam Go, deklarasi variabel dilakukan dengan kata kunci var, atau"
+chunk_size,medium,500,100,3,18,Bagaimana cara menggunakan array di Go?,3,jsonl_0_chunk0000,modul-1/README.md,0.373,Modul 1: Algoritma dan Pemrograman 2 Pendahuluan Modul ini adalah bagian dari pr
+chunk_size,large,600,100,3,16,Apa itu for-loop di Go dan bagaimana sintaksnya?,1,jsonl_0_chunk0000,modul-1/README.md,0.4046,Modul 1: Algoritma dan Pemrograman 2 Pendahuluan Modul ini adalah bagian dari pr
+chunk_size,large,600,100,3,16,Apa itu for-loop di Go dan bagaimana sintaksnya?,2,jsonl_0_chunk0001,modul-1/README.md,0.4031,Go: Operasi Numerik : +: Penjumlahan (bisa juga untuk konkatenasi string) -: Pen
+chunk_size,large,600,100,3,16,Apa itu for-loop di Go dan bagaimana sintaksnya?,3,jsonl_9_chunk0000,modul-14/README.md,0.325,🚀 Latihan Golang: Sistem Pencarian & Pengurutan Nilai Mahasiswa Latihan ini dira
+chunk_size,large,600,100,3,16,Jelaskan algoritma selection sort,1,jsonl_6_chunk0000,modul-12/README.md,0.8849,Selection Sort Pengertian Selection Sort Algoritma Selection Sort merupakan sala
+chunk_size,large,600,100,3,16,Jelaskan algoritma selection sort,2,jsonl_7_chunk0000,modul-13/README.md,0.8059,Pengertian Insertion Sort Insertion sort merupakan salah satu jenis dari algorit
+chunk_size,large,600,100,3,16,Jelaskan algoritma selection sort,3,jsonl_9_chunk0000,modul-14/README.md,0.6573,🚀 Latihan Golang: Sistem Pencarian & Pengurutan Nilai Mahasiswa Latihan ini dira
+chunk_size,large,600,100,3,16,Bagaimana cara mendeklarasikan variabel di Go?,1,jsonl_0_chunk0001,modul-1/README.md,0.4216,Go: Operasi Numerik : +: Penjumlahan (bisa juga untuk konkatenasi string) -: Pen
+chunk_size,large,600,100,3,16,Bagaimana cara mendeklarasikan variabel di Go?,2,jsonl_0_chunk0000,modul-1/README.md,0.4069,Modul 1: Algoritma dan Pemrograman 2 Pendahuluan Modul ini adalah bagian dari pr
+chunk_size,large,600,100,3,16,Bagaimana cara mendeklarasikan variabel di Go?,3,jsonl_9_chunk0000,modul-14/README.md,0.3406,🚀 Latihan Golang: Sistem Pencarian & Pengurutan Nilai Mahasiswa Latihan ini dira
+chunk_size,large,600,100,3,16,Apa itu rekursi dalam pemrograman?,1,jsonl_2_chunk0000,modul-4/README.md,0.7704,Modul 4 Rekursif Pendahuluan Rekursi adalah sebuah konsep dalam pemrograman di m
+chunk_size,large,600,100,3,16,Apa itu rekursi dalam pemrograman?,2,jsonl_0_chunk0000,modul-1/README.md,0.5609,Modul 1: Algoritma dan Pemrograman 2 Pendahuluan Modul ini adalah bagian dari pr
+chunk_size,large,600,100,3,16,Apa itu rekursi dalam pemrograman?,3,jsonl_3_chunk0000,modul-5/README.md,0.4944,"Modul 5: Latihan - Function, Procedure, Recursive Modul ini hanya berisi soal la"
+chunk_size,large,600,100,3,16,Bagaimana cara menggunakan array di Go?,1,jsonl_4_chunk0000,modul-7/README.md,0.553,Modul 7 - Array (Bahasa Go) Modul ini menjelaskan penggunaan struktur data Array
+chunk_size,large,600,100,3,16,Bagaimana cara menggunakan array di Go?,2,jsonl_0_chunk0001,modul-1/README.md,0.4233,Go: Operasi Numerik : +: Penjumlahan (bisa juga untuk konkatenasi string) -: Pen
+chunk_size,large,600,100,3,16,Bagaimana cara menggunakan array di Go?,3,jsonl_0_chunk0000,modul-1/README.md,0.373,Modul 1: Algoritma dan Pemrograman 2 Pendahuluan Modul ini adalah bagian dari pr
